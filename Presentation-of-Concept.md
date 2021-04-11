@@ -5,3 +5,4 @@ When exploring the theme of vision, I decided to create a very literal approach.
 Being able to combine this central ability with different upgrades, new interactions and additional colors to swap between can lead to an creatively challenging and rewarding player experience.
 
 ![Concept for a puzzle level. The player is unable to reach the red key block and must instead use their ability to get it under the see saw and jump on the block](https://imgur.com/QUxnABO)
+
