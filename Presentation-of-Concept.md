@@ -1,0 +1,1 @@
+When exploring the theme of vision, I decided to create a very literal approach. I developed a concept of having a player switch between viewing differently colored objects. 
