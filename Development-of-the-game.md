@@ -1,1 +1,8 @@
 The development of the game was a bit of a bumpy road at first but the working on the main bulk of the project was fun, exciting and taught me so much about unity and game development.
+
+Originally, I wanted to develop a 3rd person puzzle platformer where objects popped in and out of existence. While this idea was fun to design, after presentations, and after being inspired by my peers, I started developing a new idea which I felt a lot more passion for. 
+
+I wanted to develop a 2d platformer where you were surrounded in darkness apart from a small light source which you would guide around using the mouse. I wanted the gameplay to be fun and fluid, but I also wanted the gameplay to feel slower, as players explored the caverns using their light source to find little secrets hidden around the map. 
+
+The first step of development was getting the core systems to work. I started off by doing some research as I wanted my players movement to feel good. This movement changed constantly over development, until it eventually settled on the system in the game today. I also had to get the lighting working and have the "Bright Fly", the name of the light source, follow the mouse. Getting it to follow the mouse was easy but I had some serious issues getting lighting to work. It took around a week before I finally managed to convert my project into the Universal Rendering Pipeline, which allowed me to set up and use 2d lights. While trying to figure this out though, I ran my first playtests. The playtests can be found on a separate page as they were extremely valuable and helped me continue development further and make great changes to my system, and some changes I didn't have the time to implement. 
+
