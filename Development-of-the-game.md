@@ -1,0 +1,1 @@
+The development of the game was a bit of a bumpy road at first but the working on the main bulk of the project was fun, exciting and taught me so much about unity and game development.
