@@ -12,3 +12,5 @@ Complex systems took up the majority of my time, and afterwards I did a little b
 
 This was the original level design.
 ![](https://github.com/JohnPHealy/vision-TheOneTrueNoodle/blob/main/File_000.png)
+
+I ended up only using the top slice of space as I decided that it would be too much for the player to explore without a much more interesting reward system.
