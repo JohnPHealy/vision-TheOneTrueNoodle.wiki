@@ -3,3 +3,5 @@ This is a project I have worked on over the last few months. You play as a small
 I worked on this project on a seperate private github, although the final result was pushed onto this github as I was having issues with creating a project in this github.
 
 More details about the games development can be found on the [development page](https://github.com/JohnPHealy/vision-TheOneTrueNoodle/wiki/Development-of-the-game). 
+
+And you can find a build version on Itch.io [here](https://ryanoc0202gmailcom.itch.io/visions-game)
